@@ -15,6 +15,9 @@
       --card-4-bg: #F0F7FF;
       --card-4-border: #0056B3;
       --card-4-btn: #0056B3;
+      --card-5-bg: #F0FDF4;
+      --card-5-border: #15803D;
+      --card-5-btn: #15803D;
     }
 
     * {
@@ -55,10 +58,10 @@
 
     .course-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 32px;
       width: 100%;
-      max-width: 960px;
+      max-width: 1100px;
     }
 
     .course-card {
@@ -83,10 +86,7 @@
       border-color: var(--card-3-border);
     }
 
-    .card-lesson3 .badge {
-      background-color: var(--card-3-btn);
-    }
-
+    .card-lesson3 .badge,
     .card-lesson3 .enter-btn {
       background-color: var(--card-3-btn);
     }
@@ -97,12 +97,20 @@
       border-color: var(--card-4-border);
     }
 
-    .card-lesson4 .badge {
+    .card-lesson4 .badge,
+    .card-lesson4 .enter-btn {
       background-color: var(--card-4-btn);
     }
 
-    .card-lesson4 .enter-btn {
-      background-color: var(--card-4-btn);
+    /* 第五課：形容詞過去與過去否定（鮮明翠綠高對比） */
+    .card-lesson5 {
+      background-color: var(--card-5-bg);
+      border-color: var(--card-5-border);
+    }
+
+    .card-lesson5 .badge,
+    .card-lesson5 .enter-btn {
+      background-color: var(--card-5-btn);
     }
 
     .badge {
@@ -180,14 +188,17 @@
       </div>
       <div class="enter-btn">進入第四課 →</div>
     </a>
-  </main>
- <!-- 第五課連結卡片 -->
-    <a href="lesson4/index.html" class="course-card card-lesson4">
+
+    <!-- 第五課連結卡片 -->
+    <a href="lesson5/index.html" class="course-card card-lesson5">
       <div>
         <span class="badge">第 5 課</span>
-        <h2 class="course-title">形容詞過去與過去否定 </h2>
+        <h2 class="course-title">形容詞過去與過去否定</h2>
         <p class="course-desc">形容詞、形容動詞過去式互動練習。</p>
       </div>
       <div class="enter-btn">進入第五課 →</div>
+    </a>
+  </main>
+
 </body>
 </html>
